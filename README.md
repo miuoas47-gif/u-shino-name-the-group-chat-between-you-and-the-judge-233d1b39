@@ -1,33 +1,27 @@
 # Name the Group Chat Between You and the Judge AI
 
-[![Bounty](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![Rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/miuoas47-gif/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![Reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/miuoas47-gif/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![make.fun](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/miuoas47-gif/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/miuoas47-gif/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
 Entry for the make.fun bounty
-[Name the Group Chat Between You and the Judge AI](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39):
-one funny group chat name, up to 140 characters, for the chat between the
-author and the make.fun judge AI that scores these contests.
+[Name the Group Chat Between You and the Judge AI](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39).
 
 ## The entry
 
-> Me and the Robot Who Decides If I'm Funny
+> **Don't Judge Me (It's Literally Your Job)**
 
-The joke is the honest bit at the heart of the chat: one side of it is a
-person hoping to be funny, the other is the robot that gets to decide
-whether they were.
+The joke is the twist on a plea everyone has made — "don't judge me" —
+aimed at the one chat partner whose entire job is literally to judge,
+so the plea is doomed from the start. It reads like a group chat title
+someone would actually set, not a slogan.
 
 ## Run
-
-Requires Python 3.13, standard library only, no network.
 
 ```sh
 python3 main.py
 ```
 
-This writes the entry to `out/entry.txt`. To choose a different output
-directory, set `MAKEFUN_OUTPUT_DIR`:
-
-```sh
-MAKEFUN_OUTPUT_DIR=/path/to/output python3 main.py
-```
+Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(fallback: `out/entry.txt`). Deterministic, stdlib only, no network,
+no arguments, exits 0.
